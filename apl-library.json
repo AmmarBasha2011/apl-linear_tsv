@@ -1,20 +1,20 @@
 {
-  "name": "linear_tsv",
-  "package": "linear-tsv",
-  "version": "1.0.0",
-  "title": "مكتبة linear_tsv — مكتبة tsv للغة APL للغة APL",
-  "description": "مكتبة tsv للغة APL. كلمات عربية للغة APL تلف حزمة tsv.",
-  "entry": "linear_tsv_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "linear-tsv"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "linear_tsv"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-linear_tsv"
+ "name": "linear_tsv",
+ "package": "linear-tsv",
+ "version": "1.0.0",
+ "title": "مكتبة linear_tsv للغة APL",
+ "description": "مكتبة tsv للغة APL. كلمات عربية للغة APL تلف حزمة tsv.",
+ "entry": "linear_tsv_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "linear-tsv"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "linear_tsv"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-linear_tsv"
 }
